@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{37B88170-C999-4E41-9F0C-7FA8681AB94B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ReLogic</RootNamespace>
+    <AssemblyName>ReLogic</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Xna.Framework" />
+    <Reference Include="Microsoft.Xna.Framework.Game">
+      <HintPath>..\..\TShock插件成品\Microsoft.Xna.Framework.Game.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xna.Framework.Graphics" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Graphics\DynamicSpriteFont.cs" />
+    <Compile Include="Graphics\DynamicSpriteFontExtensionMethods.cs" />
+    <Compile Include="Graphics\DynamicSpriteFontReader.cs" />
+    <Compile Include="Graphics\FontPage.cs" />
+    <Compile Include="IO\ConsoleOutputMirror.cs" />
+    <Compile Include="Localization\IME\FnaIme.cs" />
+    <Compile Include="Localization\IME\PlatformIme.cs" />
+    <Compile Include="Localization\IME\UnsupportedPlatformIme.cs" />
+    <Compile Include="Localization\IME\WindowsIme.cs" />
+    <Compile Include="Localization\IME\Windows\ImeUi.cs" />
+    <Compile Include="Localization\IME\Windows\Imm.cs" />
+    <Compile Include="Localization\IME\Windows\ImmNative.cs" />
+    <Compile Include="OS\FnaPlatform.cs" />
+    <Compile Include="OS\LinuxPlatform.cs" />
+    <Compile Include="OS\OsxPlatform.cs" />
+    <Compile Include="OS\Platform.cs" />
+    <Compile Include="OS\PlatformType.cs" />
+    <Compile Include="OS\WindowsPlatform.cs" />
+    <Compile Include="OS\Windows\NativeMethods.cs" />
+    <Compile Include="OS\Windows\STATaskInvoker.cs" />
+    <Compile Include="OS\Windows\WindowsApi.cs" />
+    <Compile Include="OS\Windows\WindowsMessage.cs" />
+    <Compile Include="OS\Windows\WindowsMessageHook.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reflection\IdDictionary.cs" />
+    <Compile Include="Text\GlyphMetrics.cs" />
+    <Compile Include="Text\IFontMetrics.cs" />
+    <Compile Include="Text\StringBuilderExtension.cs" />
+    <Compile Include="Text\StringReaderWrapExtension.cs" />
+    <Compile Include="Text\TextUtilities.cs" />
+    <Compile Include="Text\WrappedTextBuilder.cs" />
+    <Compile Include="Utilities\AttributeUtilities.cs" />
+    <Compile Include="Utilities\MultiTimer.cs" />
+    <Compile Include="Utilities\ReinterpretCast.cs" />
+    <Compile Include="Utilities\SlotId.cs" />
+    <Compile Include="Utilities\SlotVector.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Microsoft.Xna.Framework.RuntimeProfile" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{37B88170-C999-4E41-9F0C-7FA8681AB943}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

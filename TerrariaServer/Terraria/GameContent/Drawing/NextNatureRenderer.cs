@@ -1,0 +1,167 @@
+﻿using System;
+using System.Collections.Generic;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Terraria.DataStructures;
+using Terraria.Graphics.Shaders;
+
+namespace Terraria.GameContent.Drawing
+{
+	// Token: 0x020008FC RID: 2300
+	public class NextNatureRenderer : INatureRenderer
+	{
+		// Token: 0x060046D1 RID: 18129 RVA: 0x00676524 File Offset: 0x00674724
+		public void DrawNature(Texture2D texture, Vector2 position, Rectangle sourceRectangle, Color color, float rotation, Vector2 origin, float scale, SpriteEffects effects, float layerDepth, SideFlags seams = SideFlags.None)
+		{
+			seams |= NextNatureRenderer.GetOriginSides(sourceRectangle, origin);
+			NextNatureRenderer.Entry item = new NextNatureRenderer.Entry
+			{
+				Data = new DrawData(texture, position, new Rectangle?(sourceRectangle), color, rotation, origin, scale, effects, 0f),
+				IsGlowMask = false,
+				Seams = seams
+			};
+			this._entries.Add(item);
+		}
+
+		// Token: 0x060046D2 RID: 18130 RVA: 0x00676588 File Offset: 0x00674788
+		private static SideFlags GetOriginSides(Rectangle sourceRectangle, Vector2 origin)
+		{
+			float num = origin.X / (float)sourceRectangle.Width;
+			double num2 = (double)(1f - num);
+			float num3 = origin.Y / (float)sourceRectangle.Height;
+			float num4 = 1f - num3;
+			SideFlags sideFlags = SideFlags.None;
+			if ((double)num < 0.25)
+			{
+				sideFlags |= SideFlags.Left;
+			}
+			if (num2 < 0.25)
+			{
+				sideFlags |= SideFlags.Right;
+			}
+			if ((double)num3 < 0.25)
+			{
+				sideFlags |= SideFlags.Top;
+			}
+			if ((double)num4 < 0.25)
+			{
+				sideFlags |= SideFlags.Bottom;
+			}
+			return sideFlags;
+		}
+
+		// Token: 0x060046D3 RID: 18131 RVA: 0x00676608 File Offset: 0x00674808
+		public void DrawGlowmask(Texture2D texture, Vector2 position, Rectangle? sourceRectangle, Color color, float rotation, Vector2 origin, float scale, SpriteEffects effects, float layerDepth)
+		{
+			NextNatureRenderer.Entry item = new NextNatureRenderer.Entry
+			{
+				Data = new DrawData(texture, position, sourceRectangle, color, rotation, origin, scale, effects, 0f),
+				IsGlowMask = true
+			};
+			this._entries.Add(item);
+		}
+
+		// Token: 0x060046D4 RID: 18132 RVA: 0x00676654 File Offset: 0x00674854
+		public void DrawAfterAllObjects(SpriteBatchBeginner beginner)
+		{
+			if (this._entries.Count == 0)
+			{
+				return;
+			}
+			TimeLogger.StartTimestamp fromTimestamp = TimeLogger.Start();
+			float num = 0f;
+			if (Main.dayTime)
+			{
+				float fromValue = (float)Main.time;
+				float num2 = 54000f;
+				float val = Utils.Remap(fromValue, 1200f, 5400f, 0f, 1f, true) * Utils.Remap(fromValue, 1200f, 7200f, 1f, 0f, true) * 0.3f;
+				float num3 = Utils.Remap(fromValue, num2 - 10800f, num2 - 4200f, 0f, 1f, true) * Utils.Remap(fromValue, num2 - 1800f, num2 - 600f, 1f, 0f, true) * 0.4f;
+				num3 *= num3;
+				float val2 = Utils.Remap(fromValue, 0f, 7200f, 0f, 1f, true) * Utils.Remap(fromValue, num2 - 7200f, num2, 1f, 0f, true) * 0f;
+				num = Math.Max(Math.Max(val, num3), val2);
+				if (Main.eclipse)
+				{
+					num = 0f;
+				}
+			}
+			num *= 0.4f;
+			Vector2 lastCelestialBodyPosition = Main.LastCelestialBodyPosition;
+			float num4 = Utils.Remap(Math.Min(lastCelestialBodyPosition.X, 1f - lastCelestialBodyPosition.X), 0f, 0.010416667f, 0f, 1f, true);
+			num *= num4;
+			if (!Main.ShouldDrawSurfaceBackground() || !Main.HorizonHelper.SunVisibilityEnabled)
+			{
+				num = 0f;
+			}
+			if (num == 0f)
+			{
+				this.DrawWithoutShader(beginner, Main.spriteBatch);
+			}
+			else
+			{
+				this.DrawWithLitNatureShader(beginner, num, lastCelestialBodyPosition);
+			}
+			this._entries.Clear();
+			TimeLogger.Nature.AddTime(fromTimestamp);
+		}
+
+		// Token: 0x060046D5 RID: 18133 RVA: 0x00676818 File Offset: 0x00674A18
+		private void DrawWithoutShader(SpriteBatchBeginner beginner, SpriteBatch spriteBatch)
+		{
+			beginner.Begin(spriteBatch);
+			foreach (NextNatureRenderer.Entry entry in this._entries)
+			{
+				DrawData data = entry.Data;
+				data.Draw(spriteBatch);
+			}
+			spriteBatch.End();
+		}
+
+		// Token: 0x060046D6 RID: 18134 RVA: 0x00676884 File Offset: 0x00674A84
+		private void DrawWithLitNatureShader(SpriteBatchBeginner beginner, float visibility, Vector2 sunPosition)
+		{
+			SpriteDrawBuffer spriteBuffer = Main.spriteBuffer;
+			foreach (NextNatureRenderer.Entry entry in this._entries)
+			{
+				DrawData data = entry.Data;
+				data.Draw(spriteBuffer);
+			}
+			MiscShaderData miscShaderData = GameShaders.Misc["LitNature"];
+			Vector2 vector = Vector2.Transform(Main.ReverseGravitySupport(sunPosition * Main.ScreenSize.ToVector2(), 0f), Matrix.Invert(Main.Transform));
+			Vector4 specificData = new Vector4(vector.X, vector.Y, visibility, 0f);
+			miscShaderData.UseImage1(Main.HorizonHelper.SunVisibilityPixelTexture);
+			miscShaderData.UseSpriteTransformMatrix(new Matrix?(beginner.transformMatrix));
+			Color color;
+			Color color2;
+			HorizonHelper.GetCelestialBodyColors(out color, out color2);
+			Color color3 = Main.dayTime ? color : color2;
+			Vector3 vector2 = Main.rgbToHsl(color3);
+			color3 = Main.hslToRgb(vector2.X, Utils.Clamp<float>(vector2.Y * 8f, 0f, 1f), vector2.Z * 1f, byte.MaxValue) * 0.5f;
+			miscShaderData.UseColor(Color.Lerp(color3, new Color(255, 200, 0), 0.8f));
+			int num = 0;
+			foreach (NextNatureRenderer.Entry entry2 in this._entries)
+			{
+				specificData.W = (float)(entry2.IsGlowMask ? ((SideFlags)(-1)) : entry2.Seams);
+				miscShaderData.UseShaderSpecificData(specificData);
+				miscShaderData.Apply(new DrawData?(entry2.Data));
+				spriteBuffer.DrawSingle(num++);
+			}
+			spriteBuffer.Unbind();
+		}
+
+		// Token: 0x0400714D RID: 29005
+		private readonly List<NextNatureRenderer.Entry> _entries = new List<NextNatureRenderer.Entry>();
+
+		// Token: 0x020008FD RID: 2301
+		private struct Entry
+		{
+			// Token: 0x0400714E RID: 29006
+			public DrawData Data;
+
+			// Token: 0x0400714F RID: 29007
+			public SideFlags Seams;
+
+			// Token: 0x04007150 RID: 29008
+			public bool IsGlowMask;
+		}
+	}
+}

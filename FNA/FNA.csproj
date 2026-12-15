@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{37B88170-C999-4E41-9F0C-7FA8681AB944}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FNA</RootNamespace>
+    <AssemblyName>FNA</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Dav1dfile\Bindings.cs" />
+    <Compile Include="FAudio.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioCategory.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioChannels.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioEmitter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioEngine.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioListener.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\AudioStopOptions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\Cue.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\DynamicSoundEffectInstance.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\InstancePlayLimitException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\Microphone.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\MicrophoneState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\NamespaceDoc.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\NoAudioHardwareException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\NoMicrophoneConnectedException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\RendererDetail.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\SoundBank.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\SoundEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\SoundEffectInstance.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\SoundState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Audio\WaveBank.cs" />
+    <Compile Include="Microsoft\Xna\Framework\BoundingBox.cs" />
+    <Compile Include="Microsoft\Xna\Framework\BoundingFrustum.cs" />
+    <Compile Include="Microsoft\Xna\Framework\BoundingSphere.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Color.cs" />
+    <Compile Include="Microsoft\Xna\Framework\ContainmentType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\AlphaTestEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ArrayReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\BasicEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\BooleanReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\BoundingBoxReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\BoundingFrustumReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\BoundingSphereReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ByteReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\CharReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ColorReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentExtensions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentLoadException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentSerializerAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentSerializerCollectionItemNameAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentSerializerIgnoreAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentSerializerRuntimeTypeAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentSerializerTypeVersionAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentTypeReader.2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentTypeReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ContentTypeReaderManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\CurveReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\DateTimeReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\DecimalReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\DictionaryReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\DoubleReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\DualTextureEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\EffectMaterialReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\EffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\EnumReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\EnvironmentMapEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ExternalReferenceReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\IndexBufferReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Int16Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Int32Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Int64Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ListReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\LzxConstants.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\LzxDecoder.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\MatrixReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ModelReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\NamespaceDoc.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\NullableReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\PlaneReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\PointReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\QuaternionReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\RayReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\RectangleReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ReflectiveReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\ResourceContentManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SByteReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SingleReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SkinnedEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SongReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SoundEffectReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\SpriteFontReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\StringReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Texture2DReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Texture3DReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\TextureCubeReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\TextureReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\TimeSpanReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\UInt16Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\UInt32Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\UInt64Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\UnsupportedWindowSizeRange.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Vector2Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Vector3Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Vector4Reader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\VertexBufferReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\VertexDeclarationReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\VideoReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Curve.cs" />
+    <Compile Include="Microsoft\Xna\Framework\CurveContinuity.cs" />
+    <Compile Include="Microsoft\Xna\Framework\CurveKey.cs" />
+    <Compile Include="Microsoft\Xna\Framework\CurveKeyCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\CurveLoopType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\CurveTangent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\BoundingBoxConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\BoundingSphereConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\ColorConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\MathTypeConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\MatrixConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\PlaneConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\PointConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\QuaternionConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\RayConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\RectangleConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\Vector2Converter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\Vector3Converter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Design\Vector4Converter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\DisplayOrientation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\DrawableGameComponent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\FNAInternalExtensions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\FNALoggerEXT.cs" />
+    <Compile Include="Microsoft\Xna\Framework\FNAPlatform.cs" />
+    <Compile Include="Microsoft\Xna\Framework\FNAWindow.cs" />
+    <Compile Include="Microsoft\Xna\Framework\FrameworkDispatcher.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Game.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameComponent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameComponentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameComponentCollectionEventArgs.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameServiceContainer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameTime.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GameWindow.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GraphicsDeviceInformation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\GraphicsDeviceManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\AlphaTestEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\BasicEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Blend.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\BlendFunction.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\BlendState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\BufferUsage.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ClearOptions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ColorWriteChannels.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\CompareFunction.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\CubeMapFace.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\CullMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DepthFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DepthStencilState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DeviceLostException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DeviceNotResetException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DirectionalLight.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DisplayMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DisplayModeCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DualTextureEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DxtUtil.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DynamicIndexBuffer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\DynamicVertexBuffer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Effect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectAnnotation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectAnnotationCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectDirtyFlags.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectHelpers.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectMaterial.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectParameter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectParameterClass.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectParameterCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectParameterType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectPass.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectPassCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectTechnique.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectTechniqueCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EnvironmentMapEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\FillMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\FNA3D.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\GraphicsAdapter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\GraphicsDevice.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\GraphicsDeviceStatus.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\GraphicsProfile.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\GraphicsResource.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IEffectFog.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IEffectLights.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IEffectMatrices.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IGraphicsDeviceService.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IndexBuffer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IndexElementSize.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IRenderTarget.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\IVertexType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Model.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelBone.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelBoneCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelEffectCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelMesh.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelMeshCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelMeshPart.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ModelMeshPartCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\NoSuitableGraphicsDeviceException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\OcclusionQuery.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Alpha8.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Bgr565.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Bgra4444.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Bgra5551.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Byte4.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\HalfSingle.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\HalfTypeHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\HalfVector2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\HalfVector4.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\IPackedVector.2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\IPackedVector.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\NormalizedByte2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\NormalizedByte4.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\NormalizedShort2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\NormalizedShort4.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Rg32.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Rgba1010102.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Rgba64.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Short2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PackedVector\Short4.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PipelineCache.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PresentationParameters.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PresentInterval.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\PrimitiveType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ProfileCapabilities.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\RasterizerState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\RenderTarget2D.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\RenderTargetBinding.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\RenderTargetCube.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\RenderTargetUsage.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ResourceCreatedEventArgs.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ResourceDestroyedEventArgs.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Resources.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SamplerState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SamplerStateCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SetDataOptions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SkinnedEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SpriteBatch.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SpriteEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SpriteEffects.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SpriteFont.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SpriteSortMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\StateHash.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\StateHashComparer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\StencilOperation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\SurfaceFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Texture.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Texture2D.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Texture3D.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\TextureAddressMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\TextureCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\TextureCube.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\TextureFilter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexBuffer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexBufferBinding.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexDeclaration.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexDeclarationCache.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexElement.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexElementFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexElementUsage.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexPositionColor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexPositionColorTexture.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexPositionNormalTexture.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexPositionTexture.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\Viewport.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\X360TexUtil.cs" />
+    <Compile Include="Microsoft\Xna\Framework\IDrawable.cs" />
+    <Compile Include="Microsoft\Xna\Framework\IGameComponent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\IGraphicsDeviceManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Buttons.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\ButtonState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePad.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadButtons.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadCapabilities.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadDeadZone.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadDPad.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadThumbSticks.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadTriggers.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\GamePadType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Keyboard.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\KeyboardState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Keys.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\KeyState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Mouse.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\MouseState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\NamespaceDoc.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\TextInputEXT.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\GestureDetector.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\GestureSample.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\GestureType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\TouchCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\TouchLocation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\TouchLocationState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\TouchPanel.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Input\Touch\TouchPanelCapabilities.cs" />
+    <Compile Include="Microsoft\Xna\Framework\IUpdateable.cs" />
+    <Compile Include="Microsoft\Xna\Framework\LaunchParameters.cs" />
+    <Compile Include="Microsoft\Xna\Framework\MarshalHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\MathHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Matrix.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Album.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\AlbumCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Artist.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\ArtistCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\BaseYUVPlayer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Genre.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\GenreCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\IVideoPlayerCodec.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaLibrary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaPlayer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaQueue.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaSource.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaSourceType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\MediaState.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Picture.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\PictureAlbum.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\PictureAlbumCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\PictureCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Playlist.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\PlaylistCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Song.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\SongCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\Video.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\VideoPlayer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\VideoPlayerAV1.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\VideoPlayerTheora.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\VideoSoundtrackType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Media\VisualizationData.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Plane.cs" />
+    <Compile Include="Microsoft\Xna\Framework\PlaneIntersectionType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\PlayerIndex.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Point.cs" />
+    <Compile Include="Microsoft\Xna\Framework\PreparingDeviceSettingsEventArgs.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Quaternion.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Ray.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Rectangle.cs" />
+    <Compile Include="Microsoft\Xna\Framework\SDL2_FNAPlatform.cs" />
+    <Compile Include="Microsoft\Xna\Framework\SDL3_FNAPlatform.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Storage\StorageContainer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Storage\StorageDevice.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Storage\StorageDeviceNotConnectedException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\TitleContainer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\TitleLocation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Vector2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Vector3.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Vector4.cs" />
+    <Compile Include="MonoGame\Utilities\AssemblyHelper.cs" />
+    <Compile Include="MonoGame\Utilities\FileHelpers.cs" />
+    <Compile Include="ObjCRuntime\MonoPInvokeCallbackAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SDL2\SDL.cs" />
+    <Compile Include="SDL3\SDL.cs" />
+    <Compile Include="Theorafile.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\AlphaTestEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\BasicEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\DualTextureEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\EnvironmentMapEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\SkinnedEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\SpriteEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\YUVToRGBAEffect.fxb" />
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Graphics\Effect\Resources\YUVToRGBAEffectR.fxb" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{37B88170-C999-4E41-9F0C-7FA8681AB943}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

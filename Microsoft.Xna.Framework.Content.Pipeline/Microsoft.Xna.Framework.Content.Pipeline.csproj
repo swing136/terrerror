@@ -1,0 +1,483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{37B88170-C999-4E41-9F0C-7FA8681AB946}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Xna.Framework.Content.Pipeline</RootNamespace>
+    <AssemblyName>Microsoft.Xna.Framework.Content.Pipeline</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Build.Framework" />
+    <Reference Include="Microsoft.Build.Utilities.v4.0" />
+    <Reference Include="Microsoft.VisualC" />
+    <Reference Include="Microsoft.Xna.Framework" />
+    <Reference Include="Microsoft.Xna.Framework.Graphics" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="$_s__RTTIBaseClassArray$_extraBytes_4.cs" />
+    <Compile Include="$_s__RTTIBaseClassArray$_extraBytes_8.cs" />
+    <Compile Include="$_TypeDescriptor$_extraBytes_19.cs" />
+    <Compile Include="$_TypeDescriptor$_extraBytes_30.cs" />
+    <Compile Include="$_TypeDescriptor$_extraBytes_78.cs" />
+    <Compile Include="$_TypeDescriptor$_extraBytes_81.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY00Q6MPBXXZ.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY01Q6AXXZ.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY02Q6AXXZ.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY05U_D3DVERTEXELEMENT9@@.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY06$$CBG.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY08$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY08$$CBG.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0A@P6AHXZ.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0A@P6AXXZ.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BA@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BC@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BD@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BF@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BJ@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BK@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0BM@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0CD@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0CE@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0CF@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0CG@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0P@$$CBD.cs" />
+    <Compile Include="-CppImplementationDetails-\$ArrayType$$$BY0P@$$CBG.cs" />
+    <Compile Include="-CrtImplementationDetails-\LanguageSupport.cs" />
+    <Compile Include="-CrtImplementationDetails-\ModuleLoadException.cs" />
+    <Compile Include="-CrtImplementationDetails-\ModuleLoadExceptionHandlerException.cs" />
+    <Compile Include="-CrtImplementationDetails-\ModuleUninitializer.cs" />
+    <Compile Include="-CrtImplementationDetails-\Progress.cs" />
+    <Compile Include="-CrtImplementationDetails-\ThisModule.cs" />
+    <Compile Include="-CrtImplementationDetails-\TriBool.cs" />
+    <Compile Include="-Module-.cs" />
+    <Compile Include="D3DDISPLAYMODEEX.cs" />
+    <Compile Include="gcroot-Microsoft.cs" />
+    <Compile Include="gcroot-System.cs" />
+    <Compile Include="HDC__.cs" />
+    <Compile Include="HINSTANCE__.cs" />
+    <Compile Include="HMENU__.cs" />
+    <Compile Include="HWND__.cs" />
+    <Compile Include="ICLRRuntimeHost.cs" />
+    <Compile Include="ICorRuntimeHost.cs" />
+    <Compile Include="ID3DXBuffer.cs" />
+    <Compile Include="ID3DXEffectCompiler.cs" />
+    <Compile Include="ID3DXInclude.cs" />
+    <Compile Include="ID3DXMesh.cs" />
+    <Compile Include="IDirect3D9.cs" />
+    <Compile Include="IDirect3D9Ex.cs" />
+    <Compile Include="IDirect3DDevice9.cs" />
+    <Compile Include="IDirect3DDevice9Ex.cs" />
+    <Compile Include="IDirect3DSurface9.cs" />
+    <Compile Include="IDirect3DTexture9.cs" />
+    <Compile Include="IUnknown.cs" />
+    <Compile Include="IXboxD3DXIncludeWrapper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\AssemblyScanner.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\AudioContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\AudioFileType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\AudioFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\ConversionFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\ConversionQuality.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Audio\WaveFormatEx.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BitCopier.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildCoordinator.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildCoordinatorSettings.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildItem.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildItemCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildOptions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\BuildRequest.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\CancelBuildException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ChildCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\CollectionUtils.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentBuildLogger.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentIdentity.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentImporter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentImporterAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentImporterContext.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentItem.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentProcessorAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ContentProcessorContext.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\CustomComparerCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ExternalReference.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ExternalReferenceSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\FontDescriptionImporter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AlphaTestMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AnimationChannel.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AnimationChannelDictionary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AnimationContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AnimationContentDictionary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\AnimationKeyframe.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BasicMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BoneContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BoneWeight.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BoneWeightCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\BoneWeightCollectionSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\CharacterCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\CharacterRegion.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\DualTextureMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\Dxt1BitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\Dxt3BitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\Dxt5BitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\DxtBitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\EffectContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\EffectMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\EnvironmentMapMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\FontDescription.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\FontDescriptionStyle.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\GeometryContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\GeometryContentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\IndexCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\IndirectPositionCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MeshBuilder.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MeshContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MeshHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MipmapChain.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\MipmapChainCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\NodeContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\NodeContentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\PixelBitmapContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\PositionCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\SkinnedMaterialContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\Texture2DContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\Texture3DContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\TextureContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\TextureCubeContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\TextureReferenceDictionary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VectorConverter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexChannel.2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexChannel.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexChannelCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexChannelCollectionSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexChannelNames.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Graphics\VertexContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\IContentImporter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\IContentProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ImporterManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\AssignmentInitializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\AssignmentType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\CompilerHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\CompilerIncludeHandler.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\CompilerMacro.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\CompilerOptions.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\Compressor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectAnnotation.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectAssignment.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectBlock.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectParameter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectPass.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectPostProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectReference.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectStateCategory.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectStateEntry.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectStateValues.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\EffectTechnique.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ExceptionHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ExpressionAssignment.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ImageProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\IndexedAssignment.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\InlineShaderAssignment.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\InternalHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\KerningHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\MeshInterop.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ObjectInitializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ParameterClass.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ParameterType.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\RefDevice.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\RefDeviceCache.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\RegisterSet.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ShaderConstantInfo.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\ShaderConstantTable.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\STypeHeader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\TrivialAssignment.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\WindowsD3DXIncludeWrapper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Interop\XboxD3DXIncludeWrapper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\InvalidContentException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\LocalizedContentImporterAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\LocalizedContentProcessorAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\LocalizedDescriptionAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\LocalizedDisplayNameAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\MemberHelperBase.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\MSBuildLogger.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\NamedValueDictionary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\NamedValueDictionarySerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\NullBuildDetector.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\OpaqueDataDictionary.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\PathUtils.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\PipelineComponentScanner.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\PipelineException.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ProcessorManager.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ProcessorParameter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ProcessorParameterCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\CompiledEffectContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\EffectProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\EffectProcessorDebugMode.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\FontDescriptionProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\FontRasterizer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\FontTextureProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\GlyphPacker.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\MaterialProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\MaterialProcessorDefaultEffect.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelBoneContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelBoneContentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelBoneContentCollectionSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelMeshContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelMeshContentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelMeshPartContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelMeshPartContentCollection.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\ModelTextureProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\PassThroughProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SongContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SongProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SoundEffectContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SoundEffectProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SpriteFontContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\SpriteTextureProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\TextureProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\TextureProcessorOutputFormat.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\TextureProcessorUtils.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\VertexBufferContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\VertexDeclarationContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Processors\VideoProcessor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ReferenceEqualityComparer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\ReflectionEmitUtils.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\RemotingSponsor.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Resources.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\AlphaTestEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ArrayWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BaseTextureWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BasicEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BooleanWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BoundingBoxWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BoundingFrustumWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BoundingSphereWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\BuiltinTypeWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ByteWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\CharWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ColorWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentCompiler.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentTypeWriter.2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentTypeWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentTypeWriterAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentTypeWriterFactory.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ContentWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\CurveWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\DateTimeWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\DecimalWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\DictionaryWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\DoubleWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\DualTextureEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\EffectMaterialWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\EffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\EnumWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\EnvironmentMapEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ExternalReferenceWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\IndexBufferWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Int16Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Int32Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Int64Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ListWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\MaterialWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\MatrixWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ModelWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\NullableWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ObjectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\PlaneWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\PointWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\QuaternionWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\RayWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\RectangleWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ReflectiveWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\ReflectiveWriterMemberHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SByteWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SingleWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SkinnedEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SongWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SoundEffectWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\SpriteFontWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\StringWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Texture2DWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Texture3DWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\TextureCubeWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\TextureWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\TimeSpanWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\UInt16Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\UInt32Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\UInt64Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Vector2Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Vector3Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\Vector4Writer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\VertexBufferWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\VertexDeclarationWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Compiler\VideoWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Alpha8Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ArraySerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Bgr565Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Bgra4444Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Bgra5551Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\BooleanSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\BoundingFrustumSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Byte4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ByteSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\CharSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\CollectionHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\CollectionSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ColorSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ContentTypeSerializer.2.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ContentTypeSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ContentTypeSerializerAttribute.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ContentTypeSerializerFactory.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\CurveKeySerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\DateTimeSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\DecimalSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\DictionarySerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\DoubleSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\EnumSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\FakeEmptyElementReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\HalfSingleSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\HalfVector2Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\HalfVector4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Int16Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Int32Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Int64Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\IntermediateReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\IntermediateSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\IntermediateWriter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\IXmlListItemSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ListSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\MathTypeSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\MatrixSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NonGenericIDictionarySerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NonGenericIListSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NormalizedByte2Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NormalizedByte4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NormalizedShort2Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NormalizedShort4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\NullableSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PackedVectorSerializer16.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PackedVectorSerializer32.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PackedVectorSerializer64.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PackedVectorSerializer8.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PlaneSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\PointSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\QuaternionSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\RectangleSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ReflectiveSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\ReflectiveSerializerMemberHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Rg32Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Rgba1010102Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Rgba64Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\SByteSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Short2Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Short4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\SingleSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\StringSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\TimeSpanSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\TypeNameHelper.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\TypeSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\UInt16Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\UInt32Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\UInt64Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Vector2Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Vector3Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\Vector4Serializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\XmlListItemSerializer.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\XmlListReader.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Serialization\Intermediate\XmlNamespaces.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\TargetPlatform.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\BuildContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\BuildTaskUtils.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\BuildXact.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\BuildXactCoordinator.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\CleanContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\GetLastOutputs.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\XapIntermediate.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\Tasks\XapParser.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\TimestampCache.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\TypeHandlerFactory.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\TypeScanner.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\UnsafeNativeMethods.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\VideoContent.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\WorkerAppDomain.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\XmlImporter.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\XnaContentImporterContext.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Content\Pipeline\XnaContentProcessorContext.cs" />
+    <Compile Include="Microsoft\Xna\Framework\EnvironmentVariables.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\EffectStateFlags.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\ProfileCapabilities.cs" />
+    <Compile Include="Microsoft\Xna\Framework\Graphics\VertexElementValidator.cs" />
+    <Compile Include="Microsoft\Xna\Framework\RegistryKeys.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="tagPALETTEENTRY.cs" />
+    <Compile Include="tagRECT.cs" />
+    <Compile Include="_ABCFLOAT.cs" />
+    <Compile Include="_D3DDEVTYPE.cs" />
+    <Compile Include="_D3DFORMAT.cs" />
+    <Compile Include="_D3DLOCKED_RECT.cs" />
+    <Compile Include="_D3DPOOL.cs" />
+    <Compile Include="_D3DPRESENT_PARAMETERS_.cs" />
+    <Compile Include="_D3DVERTEXELEMENT9.cs" />
+    <Compile Include="_D3DXINCLUDE_TYPE.cs" />
+    <Compile Include="_D3DXMACRO.cs" />
+    <Compile Include="_EXCEPTION_POINTERS.cs" />
+    <Compile Include="_GUID.cs" />
+    <Compile Include="_s__RTTIBaseClassDescriptor2.cs" />
+    <Compile Include="_s__RTTIClassHierarchyDescriptor.cs" />
+    <Compile Include="_s__RTTICompleteObjectLocator.cs" />
+    <Compile Include="__enative_startup_state.cs" />
+    <Compile Include="__s_GUID.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Microsoft\Xna\Framework\Content\Pipeline\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Microsoft.Xna.Framework.Video\Microsoft.Xna.Framework.Video.csproj">
+      <Project>{37B88170-C999-4E41-9F0C-7FA8681AB947}</Project>
+      <Name>Microsoft.Xna.Framework.Video</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{37B88170-C999-4E41-9F0C-7FA8681AB943}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
